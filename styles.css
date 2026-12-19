@@ -1,0 +1,104 @@
+/* ---------- اصلاح انتخاب متن فارسی ---------- */
+.pss-fix .cm-content {
+  text-align: start;
+}
+.pss-fix .cm-line {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+.pss-fix .markdown-preview-view p,
+.pss-fix .markdown-preview-view li,
+.pss-fix .markdown-preview-view h1,
+.pss-fix .markdown-preview-view h2,
+.pss-fix .markdown-preview-view h3,
+.pss-fix .markdown-preview-view h4,
+.pss-fix .markdown-preview-view h5,
+.pss-fix .markdown-preview-view h6,
+.pss-fix .markdown-preview-view blockquote {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+.pss-fix .cm-content,
+.pss-fix .markdown-preview-view {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* فونت دلخواه */
+.pss-font .cm-content,
+.pss-font .markdown-preview-view {
+  font-family: var(--pss-font), var(--font-text);
+}
+
+/* ---------- نوار ابزار شناور ---------- */
+.pss-toolbar {
+  position: fixed;
+  z-index: var(--layer-popover, 100);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  direction: rtl;
+  border-radius: 10px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: var(--shadow-s);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pss-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-normal);
+  box-shadow: none;
+  cursor: pointer;
+}
+.pss-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-accent);
+}
+.pss-btn svg {
+  width: 16px;
+  height: 16px;
+}
+.pss-sep {
+  width: 1px;
+  height: 18px;
+  margin: 0 3px;
+  background: var(--background-modifier-border);
+}
+
+/* ---------- PDF ---------- */
+.pss-pdf .textLayer {
+  user-select: text;
+  -webkit-user-select: text;
+}
+/* هایلایت پیش‌فرض مرورگر مخفی است؛ هایلایت یکپارچه‌ی افزونه جایگزینش می‌شود */
+.pss-pdf .textLayer ::selection,
+.pss-pdf .textLayer span::selection {
+  background: transparent !important;
+}
+.pss-hl {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.pss-hl-box {
+  position: absolute;
+  background: hsla(var(--color-accent-hsl, 258 88% 66%), 0.32);
+  border-radius: 2px;
+}
+.pss-btn-wide {
+  width: auto;
+  gap: 6px;
+  padding: 0 10px;
+  font-size: var(--font-ui-small);
+}
