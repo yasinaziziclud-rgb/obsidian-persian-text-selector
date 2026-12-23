@@ -1,9 +1,9 @@
 {
   "id": "persian-select-helper",
   "name": "Persian Select Helper",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "minAppVersion": "1.4.0",
   "description": "Better mouse selection for Persian and right-to-left text, with ZWNJ support and a floating toolbar.",
-  "author": "You",
+  "author": "Yasinazizi",
   "isDesktopOnly": false
 }
