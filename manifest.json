@@ -1,9 +1,9 @@
 {
   "id": "persian-select-helper",
   "name": "Persian Select Helper",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "minAppVersion": "1.4.0",
-  "description": "انتخاب بهتر متن فارسی/راست‌به‌چپ با ماوس، پشتیبانی از نیم‌فاصله و نوار ابزار شناور (کپی، بریدن، چسباندن، بولد و ...).",
-  "author": "Yasin",
+  "description": "Better mouse selection for Persian and right-to-left text, with ZWNJ support and a floating toolbar.",
+  "author": "You",
   "isDesktopOnly": false
 }

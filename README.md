@@ -1,7 +1,31 @@
-# انتخاب یکپارچه متن در فایل‌های PDF
+# Persian Select Helper
 
-هنگام مطالعه فایل‌های PDF، گاهی انتخاب یک جمله یا پاراگراف به‌درستی انجام نمی‌شود و متن به بخش‌های نامرتبط و تکه‌تکه تقسیم می‌شود. این مشکل می‌تواند کپی‌کردن متن، یادداشت‌برداری و مطالعه را دشوار کند.
+Better mouse selection for Persian and other right-to-left text in Obsidian, in both the editor and PDF files.
 
-این افزونه با هدف بهبود تجربه انتخاب متن در PDF طراحی شده است تا کاربران بتوانند متن موردنظر خود را به‌صورت پیوسته، منظم و بدون تکه‌تکه شدن انتخاب کنند.
+## Features
+- Detects direction per line so that selection does not jump.
+- Treats the zero-width non-joiner (ZWNJ) as part of a word.
+- Floating toolbar: copy, cut, paste, select paragraph, bold, italic, strikethrough, highlight, code and internal link.
+- Custom PDF selection engine that follows the visual reading order.
 
-**هدف اصلی:** انتخاب دقیق و یکپارچه متن، بدون به‌هم‌ریختگی ترتیب کلمات و خطوط.
+## Installation
+1. Download `main.js`, `manifest.json` and `styles.css` from the latest release.
+2. Put them in `<your vault>/.obsidian/plugins/persian-select-helper/`.
+3. Restart Obsidian, then enable **Persian Select Helper** under Settings → Community plugins.
+
+## Usage
+- **Editor:** select text with the mouse and use the floating toolbar.
+- **PDF:** drag to select, double-click for a word, triple-click for a paragraph, Shift+click to extend. Copy with Ctrl/Cmd+C.
+- **Commands:** toggle the Persian selection fix, or select the whole paragraph.
+- **Settings:** choose toolbar buttons, turn features on or off, and set a custom font.
+
+## Privacy
+The plugin reads the clipboard only when you press the paste button, and writes to it when you copy or cut. It makes no network requests.
+
+## License
+MIT
+
+---
+
+## فارسی
+انتخاب بهتر متن فارسی با ماوس در ویرایشگر و فایل‌های PDF، با پشتیبانی از نیم‌فاصله و نوار ابزار شناور.
