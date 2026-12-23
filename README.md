@@ -26,6 +26,3 @@ The plugin reads the clipboard only when you press the paste button, and writes 
 MIT
 
 ---
-
-## فارسی
-انتخاب بهتر متن فارسی با ماوس در ویرایشگر و فایل‌های PDF، با پشتیبانی از نیم‌فاصله و نوار ابزار شناور.
